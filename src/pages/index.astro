@@ -1,0 +1,159 @@
+---
+import MahaStrideLayout from '@layouts/MahaStrideLayout.astro';
+import MahaStrideHeader from '@components/maharashtra/MahaStrideHeader.astro';
+import AccessGateway from '@components/maharashtra/AccessGateway.astro';
+import AiAgentFab from '@components/maharashtra/AiAgentFab.astro';
+import MahaStrideFooter from '@components/maharashtra/MahaStrideFooter.astro';
+---
+
+<MahaStrideLayout
+    title="MahaSTRIDE - Government of Maharashtra"
+    description="Strengthening Institutional Capabilities for Enabling Growth - Real-time Monitoring for the $1 Trillion Economy Roadmap"
+>
+    <MahaStrideHeader />
+
+    <main class="min-h-screen relative overflow-hidden">
+        <!-- Background Gradient -->
+        <div class="absolute inset-0 bg-gradient-to-br from-[#0f172a] via-[#1e3a8a] to-[#115e59]"></div>
+
+        <!-- Particle/Mesh Effect Background -->
+        <div class="absolute inset-0 opacity-20">
+            <div class="mesh-pattern"></div>
+        </div>
+
+        <!-- Split Screen Container -->
+        <div class="relative z-10 flex flex-col lg:flex-row min-h-screen">
+            <!-- Left Panel - Logo & Branding -->
+            <div class="left-panel w-full lg:w-1/2 flex flex-col items-center justify-center px-8 py-16 lg:py-20">
+                <!-- Logo Container -->
+                <div class="logo-container mb-8 lg:mb-10">
+                    <div class="logo-glow">
+                        <img
+                            src="/images/maharashtra-logo.webp"
+                            alt="Government of Maharashtra Seal"
+                            class="w-40 h-40 sm:w-48 sm:h-48 lg:w-56 lg:h-56 xl:w-64 xl:h-64 object-contain drop-shadow-2xl"
+                        />
+                    </div>
+                </div>
+
+                <!-- Branding Text -->
+                <div class="text-center">
+                    <h1 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-3 leading-tight">
+                        Government of Maharashtra
+                    </h1>
+                    <h2 class="font-sans text-xl sm:text-2xl lg:text-3xl font-semibold mb-6">
+                        <span class="bg-gradient-to-r from-[#fbbf24] via-[#f97316] to-[#10b981] bg-clip-text text-transparent">
+                            MahaSTRIDE
+                        </span>
+                    </h2>
+                    <p class="font-sans text-base sm:text-lg text-white/70 max-w-md mx-auto leading-relaxed mb-4">
+                        Strengthening Institutional Capabilities for Enabling Growth
+                    </p>
+                    <p class="font-sans text-sm sm:text-base text-white/60 max-w-sm mx-auto">
+                        Real-time Monitoring for the
+                        <span class="text-[#fbbf24] font-semibold">$1 Trillion Economy</span>
+                        Roadmap
+                    </p>
+                </div>
+
+                <!-- Decorative Line -->
+                <div class="mt-8 flex items-center justify-center space-x-4">
+                    <div class="h-px w-12 bg-gradient-to-r from-transparent to-[#fbbf24]/50"></div>
+                    <div class="w-2 h-2 rounded-full bg-[#fbbf24] animate-pulse"></div>
+                    <div class="h-px w-12 bg-gradient-to-l from-transparent to-[#fbbf24]/50"></div>
+                </div>
+            </div>
+
+            <!-- Vertical Divider (Desktop) -->
+            <div class="hidden lg:flex items-center">
+                <div class="w-px h-2/3 bg-gradient-to-b from-transparent via-white/20 to-transparent"></div>
+            </div>
+
+            <!-- Horizontal Divider (Mobile) -->
+            <div class="lg:hidden flex justify-center py-4">
+                <div class="h-px w-2/3 bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
+            </div>
+
+            <!-- Right Panel - Login Access -->
+            <div class="right-panel w-full lg:w-1/2 flex flex-col items-center justify-center px-4 sm:px-8 py-12 lg:py-20">
+                <!-- Access Section Header -->
+                <div class="text-center mb-8 lg:mb-10">
+                    <h3 class="font-sans text-xl sm:text-2xl font-semibold text-white mb-2">
+                        Select Your Access Level
+                    </h3>
+                    <p class="text-white/60 text-sm sm:text-base">
+                        Choose your administrative role to continue
+                    </p>
+                </div>
+
+                <!-- Access Gateway Cards -->
+                <AccessGateway />
+            </div>
+        </div>
+    </main>
+
+    <AiAgentFab />
+    <MahaStrideFooter />
+</MahaStrideLayout>
+
+<style>
+    .mesh-pattern {
+        width: 100%;
+        height: 100%;
+        background-image:
+            radial-gradient(circle at 20% 30%, rgba(251, 191, 36, 0.1) 0%, transparent 40%),
+            radial-gradient(circle at 80% 70%, rgba(16, 185, 129, 0.1) 0%, transparent 40%),
+            radial-gradient(circle at 50% 50%, rgba(249, 115, 22, 0.05) 0%, transparent 50%);
+        animation: meshFloat 20s ease-in-out infinite;
+    }
+
+    @keyframes meshFloat {
+        0%, 100% {
+            transform: translateY(0) scale(1);
+        }
+        50% {
+            transform: translateY(-20px) scale(1.02);
+        }
+    }
+
+    .logo-container {
+        position: relative;
+    }
+
+    .logo-glow {
+        position: relative;
+        display: inline-block;
+    }
+
+    .logo-glow::before {
+        content: '';
+        position: absolute;
+        inset: -20px;
+        background: radial-gradient(circle, rgba(251, 191, 36, 0.2) 0%, transparent 70%);
+        border-radius: 50%;
+        animation: logoGlow 3s ease-in-out infinite;
+    }
+
+    @keyframes logoGlow {
+        0%, 100% {
+            opacity: 0.5;
+            transform: scale(1);
+        }
+        50% {
+            opacity: 0.8;
+            transform: scale(1.05);
+        }
+    }
+
+    .left-panel {
+        background: linear-gradient(135deg, rgba(15, 23, 42, 0.3) 0%, rgba(30, 58, 138, 0.2) 100%);
+    }
+
+    .right-panel {
+        background: linear-gradient(135deg, rgba(17, 94, 89, 0.2) 0%, rgba(15, 23, 42, 0.3) 100%);
+    }
+
+    h1 {
+        text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+</style>
