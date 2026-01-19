@@ -1,0 +1,66 @@
+---
+// MahaSTRIDE Header Component
+// Official branding with Government of Maharashtra seal and World Bank insignia
+---
+
+<header class="fixed top-0 left-0 right-0 z-50 glass-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+            <!-- Left: Government of Maharashtra Seal & Title -->
+            <div class="flex items-center space-x-4">
+                <!-- Government Seal Placeholder -->
+                <div class="w-14 h-14 flex items-center justify-center rounded-full bg-white/10 border border-white/20">
+                    <svg class="w-10 h-10 text-[#fbbf24]" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Ashoka Chakra inspired seal -->
+                        <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <circle cx="24" cy="24" r="3" fill="currentColor"/>
+                        <!-- Spokes -->
+                        <line x1="24" y1="4" x2="24" y2="12" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="24" y1="36" x2="24" y2="44" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="4" y1="24" x2="12" y2="24" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="36" y1="24" x2="44" y2="24" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="9.86" y1="9.86" x2="15.52" y2="15.52" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="32.48" y1="32.48" x2="38.14" y2="38.14" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="9.86" y1="38.14" x2="15.52" y2="32.48" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="32.48" y1="15.52" x2="38.14" y2="9.86" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+
+                <!-- Title Block -->
+                <div class="flex flex-col">
+                    <span class="font-serif text-sm sm:text-base text-white/90 font-semibold tracking-wide">
+                        Government of Maharashtra
+                    </span>
+                    <span class="font-sans text-lg sm:text-xl font-bold text-white tracking-tight">
+                        Maha<span class="text-[#fbbf24]">STRIDE</span>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Right: World Bank Supported Badge -->
+            <div class="hidden sm:flex items-center space-x-3">
+                <div class="flex flex-col items-end">
+                    <span class="text-xs text-white/60 uppercase tracking-wider">Supported by</span>
+                    <span class="text-sm font-semibold text-white/90">World Bank</span>
+                </div>
+                <!-- World Bank Logo Placeholder -->
+                <div class="w-10 h-10 flex items-center justify-center rounded-lg bg-white/10 border border-white/20">
+                    <svg class="w-6 h-6 text-white/80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<style>
+    header {
+        background: rgba(15, 23, 42, 0.85);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+</style>
